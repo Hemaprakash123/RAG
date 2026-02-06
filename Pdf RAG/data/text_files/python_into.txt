@@ -1,0 +1,19 @@
+🐍  Python Programming Language — Overview
+✅ What is Python?
+Python is a high-level, interpreted, general-purpose programming language created by
+Guido van Rossum and first released in 1991. It emphasizes readability and simplicity,
+making it one of the most popular languages in the world.
+⭐ Key Features of Python
+1. Easy to Read and Write
+Python uses clean, readable syntax.
+Example:
+2. Interpreted Language
+You don’t need to compile Python code.
+It runs directly using the Python interpreter.
+3. Dynamically Typed
+You don’t need to declare variable types.
+4. Cross-Platform
+Runs on Windows, macOS, Linux, and more.
+5. Huge Standard Library
+Python comes with modules for:
+file handling
